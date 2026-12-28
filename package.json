@@ -1,0 +1,17 @@
+{
+  "name": "pixeltur-backend",
+  "version": "1.2.0",
+  "description": "PixelTur multiplayer backend with PostgreSQL",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.23.4",
+    "pg": "^8.23.1",
+    "bcryptjs": "^2.4.3"
+  }
+}
